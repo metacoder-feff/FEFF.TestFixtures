@@ -1,5 +1,4 @@
-#2025-05-05
-ARG DEV_TAG=10.0-noble@sha256:3af834758c4b1c7bc240e4751e5793d715024bc44cf7366f4bbb176331476db6
+ARG DEV_TAG=set_me
 
 FROM mcr.microsoft.com/devcontainers/dotnet:${DEV_TAG}
 
