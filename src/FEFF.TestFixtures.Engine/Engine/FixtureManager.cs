@@ -33,11 +33,7 @@ public sealed class FixtureManager : IAsyncDisposable
     private readonly ServiceProvider _provider;
     private readonly Dictionary<string, FixtureScope> _scopes = [];
 
-#if NET9_0_OR_GREATER
-    private readonly Lock _lock = new(); 
-#else
-    private readonly Object _lock = new();
-#endif
+    private readonly Lock _lock = new();
     private bool _isDisposed;
 
     //TODO: public ctor

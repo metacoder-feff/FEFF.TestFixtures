@@ -15,11 +15,7 @@ using Env = FrozenDictionary<string, string>;
 [Fixture]
 public sealed class EnvironmentFixture : IDisposable
 {
-#if NET9_0_OR_GREATER
-    private static readonly Lock __lockObj = new(); 
-#else
-    private static readonly object __lockObj = new();
-#endif
+    private static readonly Lock __lockObj = new();
 
     // Disallow parallel environment variable saving or restoring process-wide
     private static volatile Env? __oldEnv;
