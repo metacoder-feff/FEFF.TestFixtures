@@ -40,11 +40,7 @@ public static class GlobalHooksExtension
     // => scopeId
     // => dispose
 
-#if NET9_0_OR_GREATER
-    private static readonly Lock _lock = new(); 
-#else
-    private static readonly Object _lock = new();
-#endif
+    private static readonly Lock _lock = new();
     private static volatile FixtureManager? _manager;
 
     /// <summary>

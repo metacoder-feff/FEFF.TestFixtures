@@ -42,11 +42,7 @@ namespace FEFF.TestFixtures.AspNetCore.Randomness;
 public class FakeRandom : Random
 {
 
-    #if NET9_0_OR_GREATER
-        private readonly Lock _lock = new(); 
-    #else
-        private readonly Object _lock = new();
-    #endif
+    private readonly Lock _lock = new();
     private INormalizationStrategy _normalizationStrategy = new ThrowNormalization();
 
     #region INextStrategy options
